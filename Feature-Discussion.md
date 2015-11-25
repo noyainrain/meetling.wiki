@@ -5,11 +5,6 @@ user is created for every page view. This could be countered by moving new user 
 and checking for cookie support, for example with
 [cookieEnabled](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/cookieEnabled).
 
-### Details in the UI
-
-* meeting details: `meeting created on 05/03/2015 | edited by foo, bar, baz`
-* item details: `edited by foo, bar, baz | starred by foo, bar, baz`
-
 ### Menu for subpages
 
 If there is one day the need for subpages, we could convert the action bar into a menu bar that
