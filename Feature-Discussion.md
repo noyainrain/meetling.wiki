@@ -1,3 +1,7 @@
+### Text / white-space handling
+
+Before printing text (in text emails, log output, ...), collapse white space, handle newline characters (depending on whether line breaks are allowed) and wrap it nicely. Maybe the [textwrap module](https://docs.python.org/3/library/textwrap.html) could be useful.
+
 ### Client-side login
 
 At the moment, new user login is handled by the server and if the browser has cookies disabled, an
