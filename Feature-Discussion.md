@@ -1,3 +1,7 @@
+### Single page app
+
+Refactor UI from server generated pages to a single page app / a standalone JavaScript client. The UI server part would then be limited to formatting and sending emails.
+
 ### Text / white-space handling
 
 Before printing text (in text emails, log output, ...), collapse white space, handle newline characters (depending on whether line breaks are allowed) and wrap it nicely. Maybe the [textwrap module](https://docs.python.org/3/library/textwrap.html) could be useful.
