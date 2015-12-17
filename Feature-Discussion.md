@@ -1,3 +1,24 @@
+### How to implement custom input elements?
+
+A) Inherit from `input` (`type=text/check`):
+
+* (-) No custom content
+* Effort:
+    * Implement only a few attributes/properties (`value`, `readonly`, ...)
+    * Disable superfluous attributes
+
+B) Wrap `input`:
+
+* (-) Form compatibility only via hidden `input` hack
+* Effort:
+    * Implement all attributes/properties (often transfer value to hidden `input`)
+
+Details:
+
+* Attributes/properties: `name`, `value`, `readonly`, `required`, `defaultValue`, ...
+* Superfluous attributes/properties: `type`, `pattern`, ...
+* Depending on the type, some more attributes/properties are needed/superfluous: `placeholder`, `min/max`, ...
+
 ### Single page app
 
 Refactor UI from server generated pages to a single page app / a standalone JavaScript client. The UI server part would then be limited to formatting and sending emails.
