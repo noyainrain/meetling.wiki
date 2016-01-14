@@ -19,20 +19,9 @@ Details:
 * Superfluous attributes/properties: `type`, `pattern`, ...
 * Depending on the type, some more attributes/properties are needed/superfluous: `placeholder`, `min/max`, ...
 
-### Single page app
-
-Refactor UI from server generated pages to a single page app / a standalone JavaScript client. The UI server part would then be limited to formatting and sending emails.
-
 ### Text / white-space handling
 
 Before printing text (in text emails, log output, ...), collapse white space, handle newline characters (depending on whether line breaks are allowed) and wrap it nicely. Maybe the [textwrap module](https://docs.python.org/3/library/textwrap.html) could be useful.
-
-### Client-side login
-
-At the moment, new user login is handled by the server and if the browser has cookies disabled, an
-user is created for every page view. This could be countered by moving new user login to the client
-and checking for cookie support, for example with
-[cookieEnabled](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/cookieEnabled).
 
 ### Menu for subpages
 
