@@ -1,9 +1,19 @@
 ### Enhance printing
 
-We could enhance printing by:
+We could enhance printing by (sorted from lowest to highest effort):
 
-* Tweaking the website 
+* Tweaking the website to be better suited for printing - for example using the complete width of a page:
 
+```css
+@media print {
+    .meetling-page-inside {
+        max-width: none;
+    }
+}
+```
+
+* Adding a print button to the presentation mode (once it is implemented)
+* Adding a dedicated print view
 
 ### Flexible duration format
 
