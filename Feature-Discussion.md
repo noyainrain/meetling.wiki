@@ -1,3 +1,10 @@
+### Enhance printing
+
+We could enhance printing by:
+
+* Tweaking the website 
+
+
 ### Flexible duration format
 
 A more flexible input format for duration values would be nice. Possible options: `2:30` (looks like a time), `2h30m` (not easily localizable), `2 hours, 30min` (non-trivial to parse), two fields for hours and minutes (use case for hours is rare).
