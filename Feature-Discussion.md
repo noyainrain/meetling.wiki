@@ -1,3 +1,19 @@
+### Deleting objects permanently
+
+Deleting an object permanently can be challenging, because references to it may be used throughout the app. Special care must be taken if removing the references is not preferable (e.g. for users):
+
+* `User`:
+  * Referenced in `Meetling.users`, `Editable.authors` (= `Settings`, `Meeting`, `AgendaItem`)
+  * Action: Anonymize, i.e set all fields to `None` and the name to e.g. `Former user`
+* `Meeting`:
+  * Referenced in: `Meetling.meetings`
+  * Remove from meetings along with all agenda items
+* `AgendaItem`:
+  * Referenced in: `Meeting.trashed_items`
+  * Remove from trashed items
+
+Trashed objects could be registered with a due time. When the due time is reached, a garbage collection could be triggered that performs the necessary actions for deletion.
+
 ### Utility wrapper around fetch
 
 To make the use of fetch a bit less verbose (e.g. include credentials and en/-decode JSON by default) introduce a small wrapper, like:
