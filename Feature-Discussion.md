@@ -1,3 +1,17 @@
+### Utility wrapper around fetch
+
+To make the use of fetch a bit less verbose (e.g. include credentials and en/-decode JSON by default) introduce a small wrapper, like:
+
+```js
+micro.call("POST", `/api/users/${this.userObject.id}`, {name: form.elements["name"].value}).then(...);
+
+micro.call = function(method, url, args) {
+    return fetch(url, {method: method, credentials: "include", body: JSON.stringify(args)}).then(function(response) {
+        return response.json();
+    });
+};
+```
+
 ### Enhance printing
 
 We could enhance printing by (sorted from lowest to highest effort):
