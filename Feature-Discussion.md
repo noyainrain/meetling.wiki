@@ -1,3 +1,7 @@
+### default-role for more compact documentation
+
+We could wrap `pythonapi.rst`/`webapi.rst` in `.. default-role:: py:obj`/`.. default-role:: ref` and `.. default-role::`.
+
 ### Deleting objects permanently
 
 Deleting an object permanently can be challenging, because references to it may be used throughout the app. Special care must be taken if removing the references is not preferable (e.g. for users):
