@@ -1,3 +1,16 @@
+### Prominence levels
+
+A convention for styling content of different priority levels could roughly look like:
+
+| Level     | color | font-size | Miscellaneous |
+| --------- | ----- | --------- | ------------- |
+| primary   | #333  | 1rem      | |
+| secondary | #888  | 1rem      | |
+| detail    | #888  | 0.875rem  | right-aligned |
+
+* Most of the UI follows this pattern, but some parts deviate (e.g. form labels (are additionally reduced in size); heading for actions)
+* How about creating CSS classes for the different levels?
+
 ### default-role for more compact documentation
 
 We could wrap `pythonapi.rst`/`webapi.rst` in `.. default-role:: py:obj`/`.. default-role:: ref` and `.. default-role::`.
