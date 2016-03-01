@@ -1,3 +1,34 @@
+### micro API
+
+micro could consist of three components with a functionality like:
+
+`micro-server`:
+
+* `micro`
+    * `Application`
+    * `Object`
+    * `Editable`
+    * `User`
+    * `Settings`
+    * ...
+* `server`
+    * `Server`
+    * `Endpoint`
+
+`micro-client`:
+
+* `micro`
+    * `UI`
+    * `Page`
+    * `SimpleNotification`
+    * `Menu`
+    * `TimeInput`
+    * `UserElement`
+    * `UserListingElement`
+    * ...
+
+`micro-boilerplate`: See [boilerplate in current micro repository](https://github.com/NoyaInRain/micro/tree/master/boilerplate)
+
 ### Prominence levels
 
 A convention for styling content of different priority levels could roughly look like:
