@@ -1,3 +1,6 @@
+### Input
+
+
 ### micro API
 
 micro could consist of three components with a functionality like:
