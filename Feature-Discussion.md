@@ -1,5 +1,16 @@
-### Input
+### Client input validation
 
+* Best UX:
+  1. Control that allows valid input only (e.g. calendar)
+  2. Control that allows arbitrary text input, but gives feedback about invalid values (the faster, the better)
+* For *i.* wee need client side validation
+* Pros:
+  * Better UX
+  * Get rid of `InputError` (use standard `ValueError` and `TypeError`)
+  * More consistency: Validate type and value on the client, not only type (as done now by converting input to JSON)
+* Cons:
+  * Not DRY, server and client validation will be redundant
+* Experiment with client side validation and see how much redundant logic is introduced (for the most part validation shouldn't be that complex, often check for emptiness/`null` or ranges)
 
 ### micro API
 
