@@ -178,27 +178,15 @@ class Meetling:
         self.r.expire(login_code, 24 * 60 * 60)
         return login_code
 
-    def login(self, code=None):
+    def login():
         """
-        .. http:post:: /api/login
-
-           ``{"code": null}``
-
-           Log in an :ref:`User` (device).
-
-           If *code* is given, log in an existing user with the login *code*. If the login fails, a
-           :exc:`ValueError` (``code_invalid``) is returned.
-
-           If no *code* is given, ...
+        A login code can only be obtained via the UI.
         """
         if code:
-            secret = self.app.r.get(code)
-            if not secret:
-                raise ValueError('invalid')
-            self.app.r.delete(code)
-            return self.authenticate(secret)
-        else:
-            # ...
+            id = self.r.get(code)
+            if not id:
+                raise ValueError('code_invalid')
+            self.r.delete(code)
 ```
 
 ### Follow-Up meetings
