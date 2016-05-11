@@ -76,20 +76,6 @@ Deleting an object permanently can be challenging, because references to it may 
 
 Trashed objects could be registered with a due time. When the due time is reached, a garbage collection could be triggered that performs the necessary actions for deletion.
 
-### Utility wrapper around fetch
-
-To make the use of fetch a bit less verbose (e.g. include credentials and en/-decode JSON by default) introduce a small wrapper, like:
-
-```js
-micro.call("POST", `/api/users/${this.userObject.id}`, {name: form.elements["name"].value}).then(...);
-
-micro.call = function(method, url, args) {
-    return fetch(url, {method: method, credentials: "include", body: JSON.stringify(args)}).then(function(response) {
-        return response.json();
-    });
-};
-```
-
 ### Enhance printing
 
 We could enhance printing by (sorted from lowest to highest effort):
@@ -148,11 +134,6 @@ notifications.
 
 * Require the admin to provide the full URL including scheme and deduce it from that
 * Evaluate headers from the SSL proxy
-
-### How to pass notifications from the server to the client?
-
-* via hash, e.g. `#notification=foo`
-* via page attribute, e.g. `notification="foo"`
 
 ### New user flow
 
