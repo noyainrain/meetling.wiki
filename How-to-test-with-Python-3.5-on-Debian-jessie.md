@@ -11,7 +11,7 @@ sudo make altinstall
 cd {project-path}
 pyvenv-3.5 py35
 
-# Run tests with Python 3.5
+# Work in the virtual environment
 source py35/bin/activate
 # Run tests here...
 deactivate
