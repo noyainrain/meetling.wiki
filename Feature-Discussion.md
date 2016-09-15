@@ -127,14 +127,6 @@ Before printing text (in text emails, log output, ...), collapse white space, ha
 If there is one day the need for subpages, we could convert the action bar into a menu bar that
 mixes links and actions.
 
-### How to tell that we are behind a SSL proxy?
-
-Cookies could be delivered with `secure=True` and working links could be created for email
-notifications.
-
-* Require the admin to provide the full URL including scheme and deduce it from that
-* Evaluate headers from the SSL proxy
-
 ### New user flow
 
 1. Log in automatically (implemented)
