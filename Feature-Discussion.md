@@ -1,3 +1,11 @@
+### Micro base template
+
+Because every micro app needs some boilerplate HTML (like the JavaScript / compatibility check), a micro base template might be sensible. Some refactoring has been started in the experimental branch https://github.com/NoyaInRain/meetling/tree/micro-template .
+
+### Notifications via Telegram
+
+A prototype implementation is available in the experimental branch https://github.com/NoyaInRain/meetling/tree/telegram .
+
 ### Client input validation
 
 * Best UX:
