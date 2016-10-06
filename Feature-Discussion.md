@@ -1,4 +1,26 @@
-### Micro base template
+### micro update
+
+To update micro objects/properties, we could iterate over all keys, like:
+
+```python
+if version < 42:
+    for key in r.keys('*'):
+        try:
+            object = r.oget(key)
+        except ResponseError:
+            pass
+        else:
+            if object['__type__'] == 'User':
+                object['email'] = None
+            if object['__type__'] == 'Object':
+                del object['trashed']
+            # ...
+            r.oset(object['id'], object)
+```
+
+However, for objects inheriting from micro classes (e.g. `Meeting` from `Editable`), we would have to know the class hierarchy. This could be achieved by storing the hierarchy with the object (e.g. `__types__ = [...]`) or by a mapping that must be provided (e.g. `{Meeting: [Editable]}`) or by importing the class and inspecting the hierarchy.
+
+### micro base template
 
 Because every micro app needs some boilerplate HTML (like the JavaScript / compatibility check), a micro base template might be sensible. Some refactoring has been started in the experimental branch https://github.com/NoyaInRain/meetling/tree/micro-template .
 
