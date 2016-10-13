@@ -1,3 +1,7 @@
+### Incoming mails for Helpy
+
+Have a look at [mailin](https://github.com/Flolagale/mailin) for a self-hosted solution for incoming mail for Helpy. To make it work alongside with Postfix, we could for example forward only a specific address with [transport](http://www.postfix.org/transport.5.html).
+
 ### micro update
 
 To update micro objects/properties, we could iterate over all keys, like:
