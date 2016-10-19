@@ -1,3 +1,7 @@
+### Password protected meetings
+
+The secret share link of a meeting technically ensures that only allowed participants have access to it. An optional password could nevertheless increase protection in case the share link is leaked (for example by accidentally posting it to a public website or a social media feed or by simply sending it to the wrong people).
+
 ### Incoming mails for Helpy
 
 Have a look at [mailin](https://github.com/Flolagale/mailin) for a self-hosted solution for incoming mail for Helpy. To make it work alongside with Postfix, we could for example forward only a specific address with [transport](http://www.postfix.org/transport.5.html).
