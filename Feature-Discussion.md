@@ -1,3 +1,16 @@
+### Focus style
+
+It would be nice to have a common focus style, instead of using the browser default. Ideally hover and focus should look alike. Here are some ideas:
+
+```css
+:focus {
+    outline: none;
+    border: 1px solid #4d8dd9;
+    box-shadow: inset 0 0 0 1px #4d8dd9;
+    text-decoration: underline;
+}
+```
+
 ### Password protected meetings
 
 The secret share link of a meeting technically ensures that only allowed participants have access to it. An optional password could nevertheless increase protection in case the share link is leaked (for example by accidentally posting it to a public website or a social media feed or by simply sending it to the wrong people).
