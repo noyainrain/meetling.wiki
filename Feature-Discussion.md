@@ -1,3 +1,19 @@
+### micro Button form validation
+
+```js
+// Take special care for submit buttons in forms: If all is good, prevent default
+// submitting and trigger. If the form is invalid, do not trigger and let the default
+// validation handling kick in.
+if (this.form && this.type === 'submit') {
+    if (this.form.checkValidity()) {
+        event.preventDefault();
+        this.trigger();
+    }
+} else {
+    this.trigger();
+}
+```
+
 ### Focus style
 
 It would be nice to have a common focus style, instead of using the browser default. Ideally hover and focus should look alike. Here are some ideas:
