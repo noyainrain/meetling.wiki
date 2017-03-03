@@ -245,9 +245,12 @@ By default the line will wrap between words if the title consists of multiple wo
 
 ### Recursive / container check for Endpoint.check_args()
 
+Needed e.g. for `Settings.provider_description`.
+
 ```python
 {
-    'a': (str, [int]),
-    'b': {'c': str, 'd': {'e': int}}
+    'a': [int], # list of integers
+    'b': {str}, # dict of strings
+    'c': {'d': str, 'e': {'f': int}}
 }
 ```
