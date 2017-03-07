@@ -1,3 +1,23 @@
+### Collaborative lists
+
+Search keywords:
+
+* online / open source web collaborative / shared list
+* list share by link / url
+
+https://softwarerecs.stackexchange.com/questions/32290/online-collaborative-list-without-registration
+
+| Name     | Scope | Share by URL | Registration free | Tasks | Voting | Open Source | Note |
+| -------- | ----- | --------- | ------------- | --- | --- | --- | --- |
+| [Listly](https://list.ly/) | General | x |  |  |  | x | Mostly for collections |
+| [Chacy](https://chacy.com/) | Poll | x | x |  |  x |  |  |
+| [Flask Lists](https://flask.io/) | Tasks | x | x | x | | | |
+| [Wunderlist](https://www.wunderlist.com/) | Tasks | | | x | | | |
+| [Workflowy](https://workflowy.com/) | Editor | x | | x | | | |
+| [Checkvist](https://checkvist.com/) | Editor | x | | x | | | |
+
+https://trello.com/ (or open source alternatives) is a kind of general purpose list of lists
+
 ### micro Button form validation
 
 ```js
