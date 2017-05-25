@@ -1,3 +1,30 @@
+### Error reporting
+
+Logging errors is not enough and just a fallback. Errors should be reported via notification channel(s) specified via command line / config. Authentication details needed for some channels can be gathered manually and given via command line / config.
+
+There are two types of errors, infrastructure/environment (i.e. Redis connection problems) and bugs, which should be presented differently ("you should have a look" vs "please report a bug").
+
+Implement simple (db-agnostic) `message.py` library, which can be used for both error reporting and user notifications:
+
+```python
+# token, auth_request and auth are simple strings
+
+# authentication not mandatory
+token = 'foo@example.org'
+channel = EmailChannel(token)
+channel.send(...)
+
+auth_request = TelegramChannel.authenticate()
+# ... get auth via third party...
+token = TelegramChannel.finish_authenticate(auth_request, auth)
+channel = TelegramChannel(token)
+channel.send(...)
+```
+
+The same API can be used for chat rooms, minus the ability to use the authentication flow to log in.
+
+See also Twilio Notify.
+
 ### Collaborative lists
 
 Search keywords:
