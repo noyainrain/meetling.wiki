@@ -1,3 +1,22 @@
+### In-Place editing
+
+With data-binding, editing in-place is easier to implement, so maybe we should give it another try with the next page or component.
+
+```html
+<!--
+micro-editable shows the first child by default and the second if in edit mode.
+When the parent edit is set to true, editables are toggled and some other
+elements are disabled etc.
+-->
+<micro-editable data-edit="edit">
+    <p data-content="format foo"></p>
+    <input data-value="foo"></input>
+</micro-editable>
+<button is="micro-button" class="action" data-disabled="edit">Go!</button>
+```
+
+See also: http://bazaar.launchpad.net/~noya/spreact/trunk/view/head:/spreact/ui/res/static/js/spreact/ui/ui.js
+
 ### Error reporting
 
 Logging errors is not enough and just a fallback. Errors should be reported via notification channel(s) specified via command line / config. Authentication details needed for some channels can be gathered manually and given via command line / config.
