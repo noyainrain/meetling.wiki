@@ -1,8 +1,11 @@
-To set up Meetling on Debian (or a derivative like Ubuntu), do the following:
+To set up Meetling on Debian jessie, do the following:
 
 ```sh
 # Install system requirements
-sudo apt-get install python3-pip npm nodejs-legacy redis-server git
+sudo sh "echo deb https://deb.nodesource.com/node_8.x jessie main > /etc/apt/sources.list.d/nodejs.list"
+wget -O- https://deb.nodesource.com/gpgkey/nodesource.gpg.key | sudo apt-key add -
+sudo apt update
+sudo apt install python3-pip nodejs redis-server git
 
 # Get Meetling
 git clone https://github.com/NoyaInRain/meetling.git
