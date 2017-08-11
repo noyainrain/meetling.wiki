@@ -1,3 +1,7 @@
+### Support contact on boot pages
+
+The boot pages may benefit from a support contact (link or email address). Therefor the boot template could accept a contact parameter.
+
 ### In-Place editing
 
 With data-binding, editing in-place is easier to implement, so maybe we should give it another try with the next page or component.
