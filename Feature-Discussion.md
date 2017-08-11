@@ -1,6 +1,6 @@
 ### Support contact on boot pages
 
-The boot pages may benefit from a support contact (link or email address). Therefor the boot template could accept a contact parameter.
+The boot pages may benefit from a support contact (link or email address). Contact info could be passed as parameter to the micro boot template.
 
 ### In-Place editing
 
