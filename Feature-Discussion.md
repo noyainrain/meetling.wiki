@@ -44,9 +44,9 @@ channel = TelegramChannel(token)
 channel.send(...)
 ```
 
-The same API can be used for chat rooms, minus the ability to use the authentication flow to log in.
+The same API can be used for chat rooms, minus the ability to use the authentication flow to log in.]
 
-See also Twilio Notify.
+A prototype implementation is available in the experimental [message branch](https://github.com/noyainrain/meetling/tree/message).
 
 ### Collaborative lists
 
